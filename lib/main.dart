@@ -83,5 +83,5 @@ class _Calculate1PageState extends State<Calculate1Page> {
         ],
       ),
     );
-  }//
+  }//พื้นที่ผิวทรงกลม
 }
